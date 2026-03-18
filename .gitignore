@@ -1,0 +1,9 @@
+#ignore les fichiers, et ne les envoie jamais sur GitHub
+__pycache__/
+*.pyc
+.env
+venv/
+*.pdf
+faiss_index/*.index
+faiss_index/*.pkl
+.DS_Storer
